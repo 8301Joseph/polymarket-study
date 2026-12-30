@@ -4,7 +4,7 @@
 
 If a prediction market says an event has a 20% chance, does it happen about 20% of the time? This project checks that on resolved Polymarket markets in two categories, politics and sports, at 7 days, 1 day and 1 hour before each market was decided. It then asks whether any bias is large enough to trade on after costs.
 
-**Status:** analysis complete; write-up in progress. The design was pre-registered in [PREREGISTRATION.md](PREREGISTRATION.md) before any results were viewed.
+**Status:** analysis complete. Pre-registered and published on SSRN: [Prediction Market Calibration on Polymarket](https://papers.ssrn.com/abstract=7683871). The design was pre-registered in [PREREGISTRATION.md](PREREGISTRATION.md) before any results were viewed.
 
 ## Main results
 - **Prices were well calibrated.** Only 3 of the 28 price buckets with at least 30 snapshots have gaps larger than their 95% margin of error, which is about what chance alone would produce. Brier scores are 0.158 (7 days), 0.151 (1 day) and 0.153 (1 hour), against 0.250 for always guessing 50%.
